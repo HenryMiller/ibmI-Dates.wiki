@@ -4,6 +4,7 @@ Welcome to the ibmI-Dates wiki!
 3. terzo
 # Giovanni
 `select * from pippo`
+**Giovanni**
 hello
 
 
